@@ -1,3 +1,4 @@
 # Think
 # Make
-![Design](https://github.com/LorenzoKorn/TennisApp/wiki/Design)
+# [Design](https://github.com/LorenzoKorn/TennisApp/wiki/Design)
+
