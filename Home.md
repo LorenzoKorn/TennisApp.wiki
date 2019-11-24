@@ -1,5 +1,10 @@
 # Think
-In deze app kan de gebruiker spelers toevoegen. Per speler kunnen er wedstrijden geregistreerd worden tussen spelers. De rating van de spelers worden aan de hand van de wedstrijd aangepast. Naast de spelers en wedstrijden, implementeer ik een weather api zodat de gebruiker het weer op een locatie kan bekijken waar die moet spelen. 
+In deze app kan de gebruiker spelers toevoegen. Per speler kunnen er wedstrijden geregistreerd worden tussen spelers. De rating van de spelers worden aan de hand van de wedstrijd aangepast. Naast de spelers en wedstrijden, implementeer ik een weather api zodat de gebruiker het weer op een locatie kan bekijken waar die moet spelen.
+
+**extras (pas als alles klaar is):**
+* google maps.
+* wedstrijden delen. 
+* iets voor de bonus, nog te bespreken.
 # Make
 in de app gebruik ik de volgende punten:
 * LiveData
