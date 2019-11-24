@@ -11,4 +11,4 @@ in de app gebruik ik de volgende punten:
 * dao interface
 * retrofit2 voor de weather api
 * gson
-# [Design](https://github.com/LorenzoKorn/TennisApp/wiki/Design)[design](https://github.com/LorenzoKorn/TennisApp/wiki/Design)
+# Design
