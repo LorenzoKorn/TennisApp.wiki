@@ -17,4 +17,4 @@ in de app gebruik ik de volgende punten:
 * retrofit2 voor de weather api
 * gson
 # Deesign
-Doordat ik mijn adobeXD link gebruik voor mobile design kan ik het niet hiervoor gebruiken. In deze [presentatie](https://docs.google.com/presentation/d/1n1eGqkerApb691RJ8Xgd_kB3HbzFUuTM7GCaIhX0LHM/edit?usp=sharing) geef ik per scherm aan hoe het eruit komt te zien wat wat erin zit.
+[design](https://xd.adobe.com/view/d4282d9e-6b60-429f-4285-65c018284736-a219/)
