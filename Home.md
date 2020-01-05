@@ -16,5 +16,6 @@ in de app gebruik ik de volgende punten:
 * dao interface
 * retrofit2 voor de weather api
 * gson
+* spinner voor players en de steden voor het weer
 # Deesign
 [design](https://xd.adobe.com/view/d4282d9e-6b60-429f-4285-65c018284736-a219/)
